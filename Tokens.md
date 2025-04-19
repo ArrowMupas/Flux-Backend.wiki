@@ -42,7 +42,11 @@ When a user logs in with valid credentials, the backend returns a **JWT token** 
 
 If you try to access a protected route **without** a token or with an **invalid** one, you’ll get a 401 Unauthorized response like this:
 
-![Unauthorized Access](https://github.com/user-attachments/assets/bda3acd2-633c-42a5-b40c-913df6f2dee3)
+```JSON
+{
+	"message": "Token is required"
+}
+```
 
 ---
 
