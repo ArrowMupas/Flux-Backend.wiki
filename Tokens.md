@@ -31,8 +31,11 @@ When a user logs in with valid credentials, the backend returns a **JWT token** 
 
 ``` JSON
 {
-"token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6NywidXNlcm5hbWUiOiJBcnJvdyIsImVtYWlsIjoiYXJyb3dALmNvbSIsImlhdCI6MTc0NDk1OTk3MywiZXhwIjoxNzQ1MDQ2MzczfQ.3HUSxKiJbsFHxK0Gpl27IipiI_WLeeJGxgr9Zux8CXY"
+	"token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6NywidXNlcm5hbWUiOiJBcnJvdyIsImVtY
+WlsIjoiYXJyb3dALmNvbSIsImlhdCI6MTc0NDk1OTk3MywiZXhwIjoxNz
+Q1MDQ2MzczfQ.3HUSxKiJbsFHxK0Gpl27IipiI_WLeeJGxgr9Zux8CXY"
 }
+
 ```
 
 ---
