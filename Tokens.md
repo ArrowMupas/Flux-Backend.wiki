@@ -32,7 +32,7 @@ When a user logs in with valid credentials, the backend returns a **JWT token** 
 
 ---
 
-### Step 3: Accessing a Protected Route
+### Step 3: Protected Route
 
 If you try to access a protected route **without** a token or with an **invalid** one, you’ll get a 401 Unauthorized response like this:
 
@@ -40,7 +40,7 @@ If you try to access a protected route **without** a token or with an **invalid*
 
 ---
 
-### Step 4: Sending the Token (Using Insomnia or Postman)
+### Step 4: Sending the Token
 
 To access a protected route, **copy the token** you received during login and include it in the headers of your request:
 In Insomnia, it looks like this:
