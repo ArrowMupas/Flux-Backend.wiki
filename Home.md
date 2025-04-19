@@ -1,8 +1,8 @@
-# Backend Foundation ~ In Progress
+# Backend Repository
 
 This is a foundational backend setup. It’s currently a work in progress, focusing on basic CRUD operations.
 
-## 🛠 Technologies Used/ You can use
+## Technologies Used/ You can use
 
 -   **Node.js** – JavaScript runtime environment
 -   **Git** – Version control
