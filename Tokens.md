@@ -1,4 +1,4 @@
-## 🔐 JWT Authentication
+## JWT Authentication
 
 This project uses **JWT (JSON Web Tokens)** to handle user authentication. A token is required to access **protected routes**.
 
@@ -13,7 +13,7 @@ router.put('/', verifyToken, userController.updateUser);
 ```
 ---
 
-### 🛠️ Step 1: Set Up Your `.env` File
+### Step 1: Set Up Your `.env` File
 
 Add the following line to your `.env` file:
 > You can change `lupus` to any secret word or phrase you prefer — just make sure it’s long and secure.
@@ -24,7 +24,7 @@ SECRET_KEY=lupus
 
 ```
 ---
-### 🔑 Step 2: Logging In
+### Step 2: Logging In
 
 When a user logs in with valid credentials, the backend returns a **JWT token** like this:
 
@@ -32,7 +32,7 @@ When a user logs in with valid credentials, the backend returns a **JWT token** 
 
 ---
 
-### 🔒 Step 3: Accessing a Protected Route
+### Step 3: Accessing a Protected Route
 
 If you try to access a protected route **without** a token or with an **invalid** one, you’ll get a 401 Unauthorized response like this:
 
@@ -40,7 +40,7 @@ If you try to access a protected route **without** a token or with an **invalid*
 
 ---
 
-### ✅ Step 4: Sending the Token (Using Insomnia or Postman)
+### Step 4: Sending the Token (Using Insomnia or Postman)
 
 To access a protected route, **copy the token** you received during login and include it in the headers of your request:
 In Insomnia, it looks like this:
