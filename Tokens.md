@@ -55,6 +55,6 @@ If you try to access a protected route **without** a token or with an **invalid*
 To access a protected route, **copy the token** you received during login and include it in the headers of your request:
 In Insomnia, it looks like this:
 
-> Look at very bottom, follow that format. Authorization and a Bearer then paste the token.
-
 ![image](https://github.com/user-attachments/assets/fa7abbec-7de0-44dc-ba29-038d6d4a667e)
+
+> Look at very bottom, follow that format. Authorization and a Bearer then paste the token.
