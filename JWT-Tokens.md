@@ -1,8 +1,17 @@
-## JWT AUTHENTICATION
+## 🔐 JWT Authentication
 
-### This project uses **JWT (JSON Web Token) ** for handling user authentication. Tokens are required to access protected routes. Do not worry as not all routes will be protected yet for easier testing.
-Only these 2 routes for now 
-![image](https://github.com/user-attachments/assets/d85ce07f-4735-46e0-a147-73bbff9bbc7a)
+This project uses **JWT (JSON Web Tokens)** to handle user authentication. A token is required to access **protected routes**.
+
+> ⚠️ Not all routes are protected yet to make testing easier.  
+> For now, only the following **two routes** are secured using JWT:
+
+```js
+// Protected routes
+router.get('/', verifyToken, userController.getUserProfile);
+router.put('/', verifyToken, userController.updateUser);
+
+```
+
 ### So how to do it? First go to your .env file and add this. The lupus part can be any word you want. 
 ![image](https://github.com/user-attachments/assets/07593e2d-cdce-4cdb-b7d0-b277eb153cb9)
 ### When a user login with the proper credentials the backend will return a token. 
