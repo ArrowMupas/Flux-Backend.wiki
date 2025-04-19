@@ -11,12 +11,38 @@ router.get('/', verifyToken, userController.getUserProfile);
 router.put('/', verifyToken, userController.updateUser);
 
 ```
+---
 
-### So how to do it? First go to your .env file and add this. The lupus part can be any word you want. 
-![image](https://github.com/user-attachments/assets/07593e2d-cdce-4cdb-b7d0-b277eb153cb9)
-### When a user login with the proper credentials the backend will return a token. 
-![image](https://github.com/user-attachments/assets/021b371a-5bcf-4057-82d9-b891a3d4ae3e)
-### Now when you try to access a protected route it will be 
-![image](https://github.com/user-attachments/assets/bda3acd2-633c-42a5-b40c-913df6f2dee3)
-### You need to copy that token on login and put it in insomnia in the headers of the protected route.
+### 🛠️ Step 1: Set Up Your `.env` File
+
+Add the following line to your `.env` file:
+> You can change `lupus` to any secret word or phrase you prefer — just make sure it’s long and secure.
+
+```env
+# Secret Key
+SECRET_KEY=lupus
+
+```
+---
+### 🔑 Step 2: Logging In
+
+When a user logs in with valid credentials, the backend returns a **JWT token** like this:
+
+![Login Token Response](https://github.com/user-attachments/assets/021b371a-5bcf-4057-82d9-b891a3d4ae3e)
+
+---
+
+### 🔒 Step 3: Accessing a Protected Route
+
+If you try to access a protected route **without** a token or with an **invalid** one, you’ll get a 401 Unauthorized response like this:
+
+![Unauthorized Access](https://github.com/user-attachments/assets/bda3acd2-633c-42a5-b40c-913df6f2dee3)
+
+---
+
+### ✅ Step 4: Sending the Token (Using Insomnia or Postman)
+
+To access a protected route, **copy the token** you received during login and include it in the headers of your request:
+In Insomnia, it looks like this:
+
 ![image](https://github.com/user-attachments/assets/fa7abbec-7de0-44dc-ba29-038d6d4a667e)
