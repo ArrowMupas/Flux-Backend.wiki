@@ -28,7 +28,12 @@ SECRET_KEY=lupus
 
 When a user logs in with valid credentials, the backend returns a **JWT token** like this:
 
-![Login Token Response](https://github.com/user-attachments/assets/021b371a-5bcf-4057-82d9-b891a3d4ae3e)
+
+``` JSON
+{
+"token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6NywidXNlcm5hbWUiOiJBcnJvdyIsImVtYWlsIjoiYXJyb3dALmNvbSIsImlhdCI6MTc0NDk1OTk3MywiZXhwIjoxNzQ1MDQ2MzczfQ.3HUSxKiJbsFHxK0Gpl27IipiI_WLeeJGxgr9Zux8CXY"
+}
+```
 
 ---
 
