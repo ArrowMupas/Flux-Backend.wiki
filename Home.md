@@ -40,7 +40,7 @@ Backend/
 ├── models/            # Database queries
 ├── routes/            # Route declarations
 ├── middlewares/       # Auth, error handling, response helpers
-├── database/            # DB config and dotenv setup
+├── database/          # DB config
 ├── .env               # Environment variables
 └── server.js          # App entry point
 ```
