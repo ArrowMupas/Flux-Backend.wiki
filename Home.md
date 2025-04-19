@@ -28,6 +28,7 @@ This repo handles the **server-side logic**, database interactions, and API rout
 | **Git**            | Version control                        |
 | **Insomnia**       | API testing tool                       |
 | **VS Code**        | Code editor                            |
+| **Prettier**       | Code formatter                         |
 
 ---
 
