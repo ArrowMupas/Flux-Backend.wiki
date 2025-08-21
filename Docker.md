@@ -1,6 +1,9 @@
 ## How to use Docker 
 
 1. Install Docker Desktop [Download Here](http://docker.com/products/docker-desktop/)
+
+***
+
 2. Clone this Backend Repository
 * Create a folder, open it in VS code, open terminal and run this.
 
@@ -59,7 +62,7 @@ docker-compose up -d
 ```
 * To restart only the backend 
 
-> After editing backend JS files, nodemon inside Docker will automatically reload the server. No need to restart the container for small code changes.
+> After editing backend JS files, nodemon inside Docker will automatically reload the server on save. No need to restart the container for small code changes.
 
 ```bash
 
