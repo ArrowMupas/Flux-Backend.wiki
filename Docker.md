@@ -44,20 +44,20 @@ If everything worked out then you're all goods
 
 5. Here's some additional commands
 
-To stop the backend
+* To stop the backend
 ```bash
 
 docker-compose down
 
 ```
 
-To start the backend after being stopped
+* To start the backend after being stopped
 ```bash
 
 docker-compose up -d
 
 ```
-To restart only the backend 
+* To restart only the backend 
 
 > After editing backend JS files, nodemon inside Docker will automatically reload the server. No need to restart the container for small code changes.
 
@@ -67,7 +67,7 @@ docker-compose restart backend
 
 ```
 
-To rebuild everything ( sql change, package changes, js changes )
+* To rebuild everything ( sql change, package changes, js changes )
 ```bash
 # Stop and remove all containers, networks, and volumes
 docker-compose down -v
