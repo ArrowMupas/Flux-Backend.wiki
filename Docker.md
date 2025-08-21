@@ -41,7 +41,9 @@ docker-compose up -d --build
 
 ```
 
-If everything worked out then you're all goods
+If everything worked out then you're all goods.
+
+User1234, Admin1234. This will be your username and password for viewing the _logged in_ pages
 
 ***
 
